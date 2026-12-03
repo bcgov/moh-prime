@@ -49,7 +49,7 @@
     "ngx-filepond": "^7.0.0",
     "ngx-mask": "^16.0.0",
     "ngx-progressbar": "^11.0.0",
-    "node-forge": "^1.4.3",
+    "node-forge": "^1.4.4",
     "popper.js": "^1.16.0",
     "rxjs": "~7.8.2",
     "smoothscroll-polyfill": "^0.4.4",
