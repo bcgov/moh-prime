@@ -113,7 +113,7 @@ jobs:
 
       - uses: actions/setup-node@v6
         with:
-          node-version: '18.20.6'
+          node-version: '22.12.0'
 
       - name: Set up Docker Buildx
         uses: docker/setup-buildx-action@v2
@@ -137,9 +137,6 @@ jobs:
 
       - name: install yarn
         run: npm install -g yarn
-
-      - run: yarn global add @angular/compiler-cli@16.2.12
-      - run: yarn global add @angular/cli@16.2.9
 
       - name: install dependencies
         run: yarn
