@@ -24,7 +24,7 @@ git clone https://github.com/bcgov/moh-prime
 
 #### Node
 
-[Download](https://nodejs.org/en/) and install **Node v12.x**
+[Download](https://nodejs.org/en/) and install **Node.js 22.x** (version 22.12.0 or later)
 
 #### VS Code
 
@@ -40,12 +40,6 @@ git clone https://github.com/bcgov/moh-prime
 
 Load project dependancies and dev dependancies and cli tools
 
-Check the version of @angular/cli used in the package.json and use the version found there below
-
-```bash
-npm install -g @angular/cli@12.2.17
-```
-
 ```bash
 npm install -g yarn
 ```
@@ -53,6 +47,8 @@ npm install -g yarn
 ```bash
 yarn install
 ```
+
+The Angular CLI is installed with the project dependencies and can be run with `yarn ng`.
 
 ### Client
 
@@ -70,12 +66,12 @@ ng build --configuration=production
 
 #### Angular CLI Reference
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 8.3.x. Refer to the Angular CLI documentation for the available commands, but the most used commands during development will be:
+This project uses [Angular CLI](https://github.com/angular/angular-cli) version 20.3.x. Refer to the Angular CLI documentation for the available commands, but the most used commands during development will be:
 
 1. `ng serve -o` to serve your application locally in memory during development at `http://localhost:4200` through the default browser, which watches for changes, recompiles, and automatically refresh the application in the browser
 1. `ng build` to build the application, which is stored in `/dist` directory.  Use the `--configuration=production` flag for a production build, which significantly decreases the size of the application
 1. `ng g <blueprint>` to create code scaffolding for a directive, pipe, service, class, guard, interface, enum, and module
-1. `ng lint` to lint the application code using TSLint.
+1. `ng lint` to lint the application code using ESLint.
 1. `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io). The test runner has a variety of options that can be used to refine how the test suite is executed that can be found by running `ng test --help`.  One of these options allows for the narrowing of the tests run through the use of globbing patterns - `ng test --include='**/*.pipe.spec.ts'`.
 1. `ng e2e` to execute the end-to-end tests via [Protractor](http://www.protractortest.org/).
 1. `npm test` will run the tests the same way they work on github actions.

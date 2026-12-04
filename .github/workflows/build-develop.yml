@@ -113,7 +113,7 @@ jobs:
 
       - uses: actions/setup-node@v6
         with:
-          node-version: '18.20.6'
+          node-version: '22.12.0'
           cache: 'yarn'
           cache-dependency-path: prime-angular-frontend/yarn.lock
 
@@ -146,9 +146,6 @@ jobs:
 
       - name: install yarn
         run: npm install -g yarn
-
-      - run: yarn global add @angular/compiler-cli@16.2.12
-      - run: yarn global add @angular/cli@16.2.9
 
       - name: install dependencies
         run: yarn
