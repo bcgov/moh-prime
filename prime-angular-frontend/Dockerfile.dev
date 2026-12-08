@@ -7,7 +7,7 @@ WORKDIR /usr/src/app
 
 COPY . .
 
-RUN npm install -g yarn
-RUN yarn install --frozen-lockfile
+RUN npm install @angular/cli -g --silent
+RUN npm install
 
 EXPOSE 4200 49153

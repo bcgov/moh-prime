@@ -33,12 +33,13 @@ COPY package.json yarn.lock ./
 
 COPY . .
 
-# Install Yarn
-RUN npm install -g yarn
+# Install Angular CLI
+RUN npm set unsafe-perm true
+RUN npm install -g @angular/cli
 # Install dependencies
 RUN yarn ci
 # Add application
-RUN yarn run build
+RUN ng build --configuration=production
 
 ########################################
 ### Stage 2 - Production environment ###

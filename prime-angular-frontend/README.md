@@ -40,6 +40,12 @@ git clone https://github.com/bcgov/moh-prime
 
 Load project dependancies and dev dependancies and cli tools
 
+Check the version of @angular/cli used in the package.json and use the version found there below
+
+```bash
+npm install -g @angular/cli@12.2.17
+```
+
 ```bash
 npm install -g yarn
 ```
@@ -47,8 +53,6 @@ npm install -g yarn
 ```bash
 yarn install
 ```
-
-The Angular CLI is installed with the project dependencies and can be run with `yarn ng`.
 
 ### Client
 

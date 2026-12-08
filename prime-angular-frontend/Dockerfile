@@ -14,6 +14,7 @@ WORKDIR /usr/src/app
 
 COPY . .
 RUN apt-get update && \
+    apt-get install yarn && \
     apt-get install -y nginx gettext-base && \
     mkdir -p /var/cache/nginx && \
     mkdir -p /var/cache/nginx/client_temp && \
@@ -26,9 +27,9 @@ COPY nginxdev.conf /etc/nginx/nginx.template.conf
 COPY entrypoint.sh /
 
 RUN cat /usr/src/app/src/environments/environment.prod.ts
-RUN npm install -g yarn && \
-    yarn install --frozen-lockfile && \
-    yarn run build && \
+RUN npm install @angular/cli -g && \
+    yarn && \
+    ng build --configuration=production && \
     echo "NPM packages installed..."
 
 # RUN npm audit fix && \
