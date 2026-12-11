@@ -68,7 +68,7 @@
     "@angular-eslint/eslint-plugin-template": "^19.8.1",
     "@angular-eslint/schematics": "^19.8.1",
     "@angular-eslint/template-parser": "^19.8.1",
-    "@angular/cli": "^19.2.24",
+    "@angular/cli": "^22.3.1",
     "@angular/compiler-cli": "^19.2.21",
     "@angular/language-service": "^19.2.21",
     "@babel/plugin-transform-modules-systemjs": "^7.29.4",
