@@ -159,7 +159,7 @@ export class CareSettingPageComponent extends AbstractCommunitySiteRegistrationP
             );
         }),
         map((careSettingCode: CareSettingEnum) =>
-          this.vendorConfig.filter((vendorConfig: VendorConfig) => vendorConfig.careSettingCode === careSettingCode)
+          this.vendorConfig.filter((vendorConfig: VendorConfig) => vendorConfig.careSettingCode === careSettingCode && vendorConfig.discontinued === false)
         )
       )
       .subscribe((vendors: VendorConfig[]) => {
