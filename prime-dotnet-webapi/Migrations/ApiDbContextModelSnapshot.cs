@@ -4684,28 +4684,28 @@ namespace Prime.Migrations
                         new
                         {
                             Code = 7,
-                            Certified = true,
+                            Certified = false,
                             Name = "Orthotic Resident",
                             Weight = 7
                         },
                         new
                         {
                             Code = 8,
-                            Certified = true,
+                            Certified = false,
                             Name = "Prosthetic Resident",
                             Weight = 8
                         },
                         new
                         {
                             Code = 9,
-                            Certified = true,
+                            Certified = false,
                             Name = "Orthotic Intern",
                             Weight = 9
                         },
                         new
                         {
                             Code = 10,
-                            Certified = true,
+                            Certified = false,
                             Name = "Prosthetic Intern",
                             Weight = 10
                         },
@@ -20587,6 +20587,9 @@ namespace Prime.Migrations
                     b.Property<int>("CareSettingCode")
                         .HasColumnType("integer");
 
+                    b.Property<bool>("Discontinued")
+                        .HasColumnType("boolean");
+
                     b.Property<string>("Email")
                         .HasColumnType("text");
 
@@ -20604,6 +20607,7 @@ namespace Prime.Migrations
                         {
                             Code = 1,
                             CareSettingCode = 2,
+                            Discontinued = false,
                             Email = "CareConnect@phsa.ca",
                             Name = "CareConnect"
                         },
@@ -20611,6 +20615,7 @@ namespace Prime.Migrations
                         {
                             Code = 2,
                             CareSettingCode = 2,
+                            Discontinued = false,
                             Email = "support@excelleris.com",
                             Name = "Excelleris"
                         },
@@ -20618,6 +20623,7 @@ namespace Prime.Migrations
                         {
                             Code = 3,
                             CareSettingCode = 2,
+                            Discontinued = false,
                             Email = "help@iclinicemr.com",
                             Name = "iClinic"
                         },
@@ -20625,6 +20631,7 @@ namespace Prime.Migrations
                         {
                             Code = 4,
                             CareSettingCode = 2,
+                            Discontinued = false,
                             Email = "prime@medinet.ca",
                             Name = "Medinet"
                         },
@@ -20632,6 +20639,7 @@ namespace Prime.Migrations
                         {
                             Code = 5,
                             CareSettingCode = 2,
+                            Discontinued = false,
                             Email = "service@plexia.ca",
                             Name = "Plexia"
                         },
@@ -20639,6 +20647,7 @@ namespace Prime.Migrations
                         {
                             Code = 6,
                             CareSettingCode = 3,
+                            Discontinued = false,
                             Email = "",
                             Name = "TELUS Health – Kroll"
                         },
@@ -20646,6 +20655,7 @@ namespace Prime.Migrations
                         {
                             Code = 7,
                             CareSettingCode = 3,
+                            Discontinued = false,
                             Email = "",
                             Name = "Applied Robotics Inc."
                         },
@@ -20653,6 +20663,7 @@ namespace Prime.Migrations
                         {
                             Code = 8,
                             CareSettingCode = 3,
+                            Discontinued = false,
                             Email = "",
                             Name = "Loblaws/Shoppers Drug Mart"
                         },
@@ -20660,6 +20671,7 @@ namespace Prime.Migrations
                         {
                             Code = 9,
                             CareSettingCode = 3,
+                            Discontinued = false,
                             Email = "",
                             Name = "McKesson Canada"
                         },
@@ -20667,6 +20679,7 @@ namespace Prime.Migrations
                         {
                             Code = 10,
                             CareSettingCode = 3,
+                            Discontinued = true,
                             Email = "",
                             Name = "Commander Group Software"
                         },
@@ -20674,6 +20687,7 @@ namespace Prime.Migrations
                         {
                             Code = 14,
                             CareSettingCode = 4,
+                            Discontinued = false,
                             Email = "",
                             Name = "Applied Robotics Inc."
                         },
@@ -20681,6 +20695,7 @@ namespace Prime.Migrations
                         {
                             Code = 15,
                             CareSettingCode = 4,
+                            Discontinued = true,
                             Email = "",
                             Name = "Commander Group Software"
                         },
@@ -20688,6 +20703,7 @@ namespace Prime.Migrations
                         {
                             Code = 21,
                             CareSettingCode = 1,
+                            Discontinued = false,
                             Email = "",
                             Name = "CareConnect"
                         },
@@ -20695,6 +20711,7 @@ namespace Prime.Migrations
                         {
                             Code = 22,
                             CareSettingCode = 1,
+                            Discontinued = false,
                             Email = "",
                             Name = "Excelleris"
                         },
@@ -20702,6 +20719,7 @@ namespace Prime.Migrations
                         {
                             Code = 23,
                             CareSettingCode = 1,
+                            Discontinued = false,
                             Email = "",
                             Name = "iClinic"
                         },
@@ -20709,6 +20727,7 @@ namespace Prime.Migrations
                         {
                             Code = 24,
                             CareSettingCode = 1,
+                            Discontinued = false,
                             Email = "",
                             Name = "Medinet"
                         },
@@ -20716,6 +20735,7 @@ namespace Prime.Migrations
                         {
                             Code = 25,
                             CareSettingCode = 1,
+                            Discontinued = false,
                             Email = "",
                             Name = "Plexia"
                         },
@@ -20723,6 +20743,7 @@ namespace Prime.Migrations
                         {
                             Code = 26,
                             CareSettingCode = 1,
+                            Discontinued = false,
                             Email = "",
                             Name = "PharmaClik"
                         },
@@ -20730,6 +20751,7 @@ namespace Prime.Migrations
                         {
                             Code = 27,
                             CareSettingCode = 1,
+                            Discontinued = false,
                             Email = "",
                             Name = "Nexxsys"
                         },
@@ -20737,6 +20759,7 @@ namespace Prime.Migrations
                         {
                             Code = 28,
                             CareSettingCode = 1,
+                            Discontinued = false,
                             Email = "",
                             Name = "Kroll"
                         },
@@ -20744,6 +20767,7 @@ namespace Prime.Migrations
                         {
                             Code = 29,
                             CareSettingCode = 1,
+                            Discontinued = false,
                             Email = "",
                             Name = "Assyst Rx-A"
                         },
@@ -20751,6 +20775,7 @@ namespace Prime.Migrations
                         {
                             Code = 30,
                             CareSettingCode = 1,
+                            Discontinued = false,
                             Email = "",
                             Name = "WinRx"
                         },
@@ -20758,6 +20783,7 @@ namespace Prime.Migrations
                         {
                             Code = 31,
                             CareSettingCode = 1,
+                            Discontinued = false,
                             Email = "",
                             Name = "Shoppers Drug Mart HealthWatch NG"
                         },
@@ -20765,6 +20791,7 @@ namespace Prime.Migrations
                         {
                             Code = 32,
                             CareSettingCode = 1,
+                            Discontinued = false,
                             Email = "",
                             Name = "Commander Group"
                         },
@@ -20772,6 +20799,7 @@ namespace Prime.Migrations
                         {
                             Code = 33,
                             CareSettingCode = 1,
+                            Discontinued = false,
                             Email = "",
                             Name = "BDM"
                         },
@@ -20779,6 +20807,7 @@ namespace Prime.Migrations
                         {
                             Code = 34,
                             CareSettingCode = 1,
+                            Discontinued = false,
                             Email = "",
                             Name = "Meditech"
                         },
@@ -20786,6 +20815,7 @@ namespace Prime.Migrations
                         {
                             Code = 35,
                             CareSettingCode = 1,
+                            Discontinued = false,
                             Email = "",
                             Name = "Cerner"
                         });
