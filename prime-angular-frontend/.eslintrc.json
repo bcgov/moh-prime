@@ -53,7 +53,8 @@
         "plugin:@angular-eslint/template/recommended"
       ],
       "rules": {
-        "@angular-eslint/template/alt-text": "error"
+        "@angular-eslint/template/alt-text": "error",
+        "@angular-eslint/template/prefer-control-flow": "off"
       }
     }
   ]
