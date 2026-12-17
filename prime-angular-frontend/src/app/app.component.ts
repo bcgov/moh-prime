@@ -1,7 +1,6 @@
-import { Component, OnInit, Inject } from '@angular/core';
+import { Component, OnInit, Inject, DOCUMENT } from '@angular/core';
 import { ActivatedRoute, RouterEvent } from '@angular/router';
 import { Title } from '@angular/platform-browser';
-import { DOCUMENT } from '@angular/common';
 
 import { map, mergeMap } from 'rxjs/operators';
 import { Observable } from 'rxjs';

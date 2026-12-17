@@ -1,7 +1,7 @@
 ###################################
 ### Stage 1 - Build environment ###
 ###################################
-FROM public.ecr.aws/bitnami/node:14.17.0-prod AS build-deps
+FROM node:22 AS build-deps
 
 
 ## Everything should be proxied through nginx now, no separate url
@@ -48,7 +48,7 @@ FROM nginxinc/nginx-unprivileged:1.20
 ARG SVC_NAME
 ENV SVC_NAME ${SVC_NAME}
 
-COPY --from=build-deps /usr/src/app/dist/angular-frontend /opt/app-root/src
+COPY --from=build-deps /usr/src/app/dist/angular-frontend/browser /opt/app-root/src
 
 # USER 1001200000
 EXPOSE 80 8080 4200:8080
