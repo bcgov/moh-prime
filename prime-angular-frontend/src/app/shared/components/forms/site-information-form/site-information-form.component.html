@@ -89,7 +89,8 @@
       <mat-checkbox formControlName="existingPharmacyNoPEC"
                     (change)="checkAsExistingPharmacyNoPEC($event)">
         <div class="pl-3">
-          This is an existing pharmacy. PRIME will complete the site ID.
+          This is an existing {{ isCommunityPharmacy() ? "pharmacy" : "device provider" }}. PRIME will complete the site
+          ID.
         </div>
       </mat-checkbox>
     </div>
