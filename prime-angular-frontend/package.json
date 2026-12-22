@@ -18,13 +18,13 @@
   "private": true,
   "dependencies": {
     "@angular/animations": "^19.2.21",
-    "@angular/cdk": "^19.2.19",
+    "@angular/cdk": "^22.3.4",
     "@angular/common": "^19.2.23",
     "@angular/compiler": "^19.2.21",
     "@angular/core": "^19.2.21",
     "@angular/forms": "^19.2.21",
-    "@angular/material": "^19.2.19",
-    "@angular/material-moment-adapter": "^19.2.19",
+    "@angular/material": "^22.3.4",
+    "@angular/material-moment-adapter": "^22.3.4",
     "@angular/platform-browser": "^19.2.21",
     "@angular/platform-browser-dynamic": "^19.2.21",
     "@angular/router": "^19.2.21",
@@ -62,7 +62,7 @@
     "zone.js": "~0.15.1"
   },
   "devDependencies": {
-    "@angular-devkit/build-angular": "^19.2.24",
+    "@angular-devkit/build-angular": "^22.3.2",
     "@angular-eslint/builder": "^19.8.1",
     "@angular-eslint/eslint-plugin": "^19.8.1",
     "@angular-eslint/eslint-plugin-template": "^19.8.1",
